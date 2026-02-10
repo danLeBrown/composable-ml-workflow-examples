@@ -1,0 +1,24 @@
+{
+  "name": "demo-vercel-ai",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "danLeBrown",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "cli": "tsx src/cli.ts",
+    "run": "tsx"
+  },
+  "dependencies": {
+    "ai": "^6.0.78",
+    "ai-sdk-ollama": "^3.5.0",
+    "tsc": "^2.0.4",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.2",
+    "typescript": "^5.9.3"
+  }
+}
