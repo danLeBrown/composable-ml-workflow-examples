@@ -1,5 +1,5 @@
 import { generateText, ollama, ToolLoopAgent } from "ai-sdk-ollama";
-import { tools } from "./tools";
+import { tools } from "../tools";
 import { Output, tool, ToolSet } from "ai";
 import { z } from "zod";
 
